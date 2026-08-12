@@ -1,0 +1,15 @@
+Component   : PH2.0-DL-3P - duplicate
+PCB Library : PH2.0.PcbLib
+Date        : 2026/5/22
+Time        : 15:21:10
+
+
+
+Dimension : 0.28 x 0.135 in
+
+ Layer(s)              Pads(s)  Tracks(s)  Fill(s)  Arc(s)  Text(s)
+--------------------------------------------------------------------
+ Multi Layer                 3          0        0       0        0
+ Top Overlay                 0          4        0       0        0
+--------------------------------------------------------------------
+ Total                       3          4        0       0        0
